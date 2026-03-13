@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Chat Admin</h2>
+
+<div id="messages"></div>
+
+<input id="msg">
+
+<button onclick="sendMessage()">
+გაგზავნა
+</button>
+
+<script src="firebase.js"></script>
+
+<script>
+
+function sendMessage(){
+
+let text=document
+.getElementById("msg").value
+
+db.collection("chat").add({
+
+text:text,
+time:Date.now()
+
+})
+
+}
+
+db.collection("chat")
+.orderBy("time")
+.onSnapshot(snapshot=>{
+
+let html=""
+
+snapshot.forEach(doc=>{
+
+html+="<p>"+doc.data().text+"</p>"
+
+})
+
+document.getElementById("messages").innerHTML=html
+
+})
+
+</script>
+
+</body>
+</html>

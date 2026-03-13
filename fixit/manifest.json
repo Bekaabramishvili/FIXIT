@@ -1,0 +1,8 @@
+{
+"name":"Fixit",
+"short_name":"Fixit",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#0b1f3a",
+"theme_color":"#ffd60a"
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Fixit</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+</head>
+
+<body>
+
+<h1>Fixit</h1>
+
+<a href="login.html">
+<button>Login / Register</button>
+</a>
+
+<input id="search" placeholder="მაგ: ელექტრიკოსი">
+
+<button onclick="searchWorker()">
+ძებნა
+</button>
+
+<div id="results"></div>
+
+<h2>ხელოსნები რუკაზე</h2>
+
+<div id="map"></div>
+
+<a href="admin-chat.html">
+<button>ჩატი ადმინისტრაციასთან</button>
+</a>
+
+<script src="workers.js"></script>
+<script src="app.js"></script>
+<script src="map.js"></script>
+
+<script
+src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+</body>
+
+</html>
